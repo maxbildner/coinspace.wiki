@@ -14,6 +14,8 @@
 | created_at      | datetime  | null: false                  |
 | updated_at      | datetime  | null: false                  |
 
+Note* state refers to location (ex. New York)
+
 ## ``Wallet_Transactions``
 | column name      | data type     | details                  |
 |------------------|---------------|--------------------------|
@@ -25,6 +27,7 @@
 | created_at       | datetime      | null: false              |
 | updated_at       | datetime      | null: false              |
 
+
 ## ``Wallets``
 | column name        | data type | details                           |
 |--------------------|-----------|-----------------------------------|
@@ -35,6 +38,7 @@
 | created_at         | datetime  | null: false                       |
 | updated_at         | datetime  | null: false                       |
 
+
 ## ``Watchlists``
 | column name | data type | details                           |
 |-------------|-----------|-----------------------------------|
@@ -44,3 +48,15 @@
 | created_at  | datetime  | null: false                       |
 | updated_at  | datetime  | null: false                       |
 
+
+## ``Cryptocurrencies``
+| column name | data type | details                  |
+|-------------|-----------|--------------------------|
+| id          | integer   | null: false, primary key |
+| symbol      | char(3)   | null: false, indexed     |
+| name        | string    | null: false, indexed     |
+| description | string    | null: false              |
+| high        | float     | null: false              |
+| low         | float     | null: false              |
+| created_at  | datetime  | null: false              |
+| updated_at  | datetime  | null: false              |
