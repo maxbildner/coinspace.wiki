@@ -1,3 +1,11 @@
+**Component Hierarchy:**
+* ``Root``
+  * ``App``
+  * ``NavBar``
+  * main components go here
+  * ``Footer``
+
+**Frontend Routes and components:** 
 * ``/``
   * ``Splash``
 * ``/login``
