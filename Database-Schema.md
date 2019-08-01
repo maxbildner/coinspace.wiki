@@ -25,3 +25,12 @@
 | created_at       | datetime      | null: false              |
 | updated_at       | datetime      | null: false              |
 
+## ``Wallets``
+| column name        | data type | details                           |
+|--------------------|-----------|-----------------------------------|
+| id                 | integer   | null: false, primary key          |
+| currency_id        | integer   | null: false, indexed, foreign key |
+| user_id            | integer   | null: false, indexed, foreign key |
+| total_wallet_value | float     | null: false                       |
+| created_at         | datetime  | null: false                       |
+| updated_at         | datetime  | null: false                       |
