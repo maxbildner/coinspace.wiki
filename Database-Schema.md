@@ -1,4 +1,4 @@
-![Schema Diagram](https://i.imgur.com/yBddTF0.png)
+[![Schema Diagram](https://i.imgur.com/yBddTF0.png)](https://i.imgur.com/yBddTF0.png)
 
 ##  ``Users``
 
