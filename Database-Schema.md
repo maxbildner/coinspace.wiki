@@ -1,4 +1,4 @@
-[![Schema Diagram](https://raw.githubusercontent.com/wiki/maxbildner/coinbase/schema.png)](https://raw.githubusercontent.com/wiki/maxbildner/coinbase/schema.png)
+![Schema Diagram](https://i.imgur.com/yBddTF0.png)
 
 ##  ``Users``
 
