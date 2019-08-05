@@ -1,14 +1,24 @@
 # Backend Routes
 ```ruby
   # GET / (home page)
-  root 'static#home' 
+  root 'static#root' 
 
-  # POST /user (create user)
-  resource :user, only: [ :create ] 
+  
+  namespace :api, defaults: { format: json } do
+     # POST /user (create user)
+     resource :user, only: [ :create ] 
 
-  # POST /session (log in)
-  # DELETE /session (logout)
-  resource :session, only: [ :create, :destroy ]
+     # POST /session (log in)
+     # DELETE /session (logout)
+     resource :session, only: [ :create, :destroy ]
+
+     # GET /currencies (list currencies)
+     # GET /currencies/:id (show currency information)
+     resources :currencies, only: [ :index, :show ]
+  end
+  
+
+  
 
   # GET /wallets (dashboard)
   resources :wallets, only: [ :index ] do
@@ -23,12 +33,7 @@
     resources :transactions, only: [ :index, :create ] 
   end
 
-  # GET /currencies (list currencies)
-  # GET /currencies/:id (show currency information)
-  resources :currencies, only: [ :index, :show ] do
-    # GET /currencies/:id/history (history graph data for currency)
-    get :history, on: :member
-  end
+ 
 
   # GET /watches (list watches)
   # POST /watches (create new watch)
