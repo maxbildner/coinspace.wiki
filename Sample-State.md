@@ -26,7 +26,9 @@ store.getState() = {
                 symbol: 'BTC',
                 name: 'BITCOIN',
                 market_cap: 179920162901,
-                price: 9812,
+                currentPrice: 0.312,
+                changePct24HR: 4.1,
+                volume: 1.1            // 24hr volume in billions
                 circulating_supply: 17836800 
             },
             2: {
@@ -34,7 +36,9 @@ store.getState() = {
                 symbol: 'XRP',
                 name: 'XRAPID',
                 market_cap: 13655743268,
-                price: 0.312,
+                currentPrice: 0.312,
+                changePct24HR: 4.1,
+                volume: 1.1            // 24hr volume in billions
                 circulating_supply: 99999999999
             }
         }, 
