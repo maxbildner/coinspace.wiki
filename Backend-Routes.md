@@ -18,8 +18,6 @@
   end
   
 
-  
-
   # GET /wallets (dashboard)
   resources :wallets, only: [ :index ] do
     # GET /wallets/history (history graph data for all wallets)
@@ -34,7 +32,6 @@
   end
 
  
-
   # GET /watches (list watches)
   # POST /watches (create new watch)
   # DELETE /watches/:id (remove watch)
