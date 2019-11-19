@@ -13,9 +13,10 @@
 * ``/signup``
   * ``SessionForm``
 * ``/dashboard``
-  * ``PortfolioValueGraph``
+  * ``Dashboard``
+  * ``PortfolioChart``
   * ``Watchlist``
-  * ``PortfolioBreakdown``
+  * ``PortfolioWallets``
   * ``Transactions``
 * ``/prices``
   * ``SearchBar``
