@@ -4,37 +4,26 @@
   root 'static#root' 
 
   
-  namespace :api, defaults: { format: json } do
-     # POST /user (create user)
-     resource :user, only: [ :create ] 
+  namespace :api, defaults: { format: :json } do
+    # POST api/user (create user)
+    resources :users, only: [:create]
 
-     # POST /session (log in)
-     # DELETE /session (logout)
-     resource :session, only: [ :create, :destroy ]
+    # POST api/session (log in)
+    # DELETE api/session (logout)
+    resource :session, only: [:create, :destroy]
 
-     # GET /currencies (list currencies)
-     # GET /currencies/:id (show currency information)
-     resources :currencies, only: [ :index, :show ]
+    # GET api/currencies (list all currencies)
+    # GET api/currency/:id (show currency information)
+    resources :currencies, only: [ :index, :show ]
+
+    # POST api/wallet_transactions (create new wallet transaction AND update wallet value, AND user cash balance)
+    # 1st argument after resources needs to match front end ajax request url?
+    resources :wallet_transactions, only: [ :create ]
+
+    # To Implement:
+    # GET api/watchlists (retrieve all watchlist items)
+    # POST api/watchlists (create new watchlist item)
+    # DELETE api/watchlists/:id (remove watchlist item)
+    resources :watchlists, only: [ :index, :create, :destroy ]
   end
-  
-
-  # GET /wallets (dashboard)
-  resources :wallets, only: [ :index ] do
-    # GET /wallets/history (history graph data for all wallets)
-    get :history, on: :collection, to: 'wallets#portfolio_history'
-
-    # GET /wallets/:id/history (history graph data for wallet)
-    get :history, on: :member, to: 'wallets#history'
-
-    # GET /wallets/:wallet_id/transactions
-    # POST /wallets/:wallet_id/transactions
-    resources :transactions, only: [ :index, :create ] 
-  end
-
- 
-  # GET /watches (list watches)
-  # POST /watches (create new watch)
-  # DELETE /watches/:id (remove watch)
-  resources :watches, only: [ :index, :create, :destroy ]
-  
 ```
