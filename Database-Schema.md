@@ -1,4 +1,4 @@
-[![Schema Diagram](https://i.imgur.com/yBddTF0.png)](https://i.imgur.com/yBddTF0.png)
+[![Schema Diagram](https://github.com/maxbildner/coinspace/blob/master/app/assets/images/schema5.png)
 
 ##  ``Users``
 
@@ -11,6 +11,7 @@
 | email           | string    | null: false, indexed, unique |
 | password_digest | string    | null: false, indexed         |
 | session_token   | string    | null: false, indexed         |
+| cash_balance    | float     | null: false                  |
 | created_at      | datetime  | null: false                  |
 | updated_at      | datetime  | null: false                  |
 
@@ -21,8 +22,9 @@ Note* state refers to location (ex. New York)
 |------------------|---------------|--------------------------|
 | id               | integer       | null: false, primary key |
 | wallet_id        | integer       | null: false, indexed     |
+| user_id          | integer       | null: false, indexed     |
 | transaction_type | string        | null: false              |
-| quantity         | numeric(10,5) | null: false              |
+| quantity         | float         | null: false              |
 | price            | float         | null: false              |
 | created_at       | datetime      | null: false              |
 | updated_at       | datetime      | null: false              |
@@ -32,9 +34,10 @@ Note* state refers to location (ex. New York)
 | column name        | data type | details                           |
 |--------------------|-----------|-----------------------------------|
 | id                 | integer   | null: false, primary key          |
-| currency_id        | integer   | null: false, indexed, foreign key |
+| currency_symbol    | string    | null: false, indexed, foreign key |
 | user_id            | integer   | null: false, indexed, foreign key |
-| total_wallet_value | float     | null: false                       |
+| wallet_address     | string    | null: false                       |
+| total_value        | float     | null: false                       |
 | created_at         | datetime  | null: false                       |
 | updated_at         | datetime  | null: false                       |
 
@@ -49,11 +52,11 @@ Note* state refers to location (ex. New York)
 | updated_at  | datetime  | null: false                       |
 
 
-## ``Cryptocurrencies``
+## ``Currencies``
 | column name | data type | details                  |
 |-------------|-----------|--------------------------|
 | id          | integer   | null: false, primary key |
-| symbol      | char(3)   | null: false, indexed     |
+| symbol      | string    | null: false, indexed     |
 | name        | string    | null: false, indexed     |
 | description | string    | null: false              |
 | high        | float     | null: false              |
