@@ -1,4 +1,4 @@
-[![Schema Diagram](https://github.com/maxbildner/coinspace/blob/master/app/assets/images/schema5.png)
+![Schema Diagram](https://github.com/maxbildner/coinspace/blob/master/app/assets/images/schema5.png)
 
 ##  ``Users``
 
