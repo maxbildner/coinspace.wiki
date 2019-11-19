@@ -2,12 +2,12 @@
 * ``Root``
   * ``App``
   * ``NavBar``
-  * main components go here
+  * Main components go here
   * ``Footer``
 
 **Frontend Routes and components:** 
 * ``/``
-  * ``Splash``
+  * ``Splash Home Page``
 * ``/login``
   * ``SessionForm``
 * ``/signup``
@@ -17,10 +17,10 @@
   * ``Watchlist``
   * ``PortfolioBreakdown``
   * ``Transactions``
-* ``/price``
+* ``/prices``
   * ``SearchBar``
   * ``CryptoList``
-* ``/price/:crypto_id``
+* ``/price/:currency_name``
   * ``PriceGraph``
   * ``Cryptocurrency Details``
   * ``TransactionForm``
